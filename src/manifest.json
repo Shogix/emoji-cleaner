@@ -1,0 +1,41 @@
+{
+  "manifest_version": 2,
+  "name": "Emoji Cleaner",
+  "version": "0.1.18",
+  "icons": {"16":"Emoji-Cleaner.svg","32":"Emoji-Cleaner.svg","48":"Emoji-Cleaner.svg","64":"Emoji-Cleaner.svg","128":"Emoji-Cleaner.svg"},
+  "description": "Hide emojis in subject lines without changing received emails. Optionally remove them from replies and forwards.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "emoji-cleaner@constantineau.invalid",
+      "strict_min_version": "128.0"
+    }
+  },
+  "permissions": [
+    "storage"
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "experiment_apis": {
+    "emojiView": {
+      "schema": "schema.json",
+      "parent": {
+        "scopes": [
+          "addon_parent"
+        ],
+        "paths": [
+          [
+            "emojiView"
+          ]
+        ],
+        "script": "view.js"
+      }
+    }
+  }
+}

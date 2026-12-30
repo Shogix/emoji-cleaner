@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Emoji Cleaner</title>
+  <defs>
+    <radialGradient id="face" cx="48%" cy="36%" r="65%">
+      <stop stop-color="#fff694"/>
+      <stop offset=".52" stop-color="#ffe12b"/>
+      <stop offset=".86" stop-color="#ffca06"/>
+      <stop offset="1" stop-color="#ffab00"/>
+    </radialGradient>
+    <radialGradient id="white" cx="42%" cy="35%" r="65%">
+      <stop offset=".55" stop-color="#fff"/>
+      <stop offset="1" stop-color="#e5e5ed"/>
+    </radialGradient>
+    <radialGradient id="shine">
+      <stop stop-color="#fff" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="57" fill="url(#face)" stroke="#fff" stroke-width="4"/>
+  <ellipse cx="60" cy="21" rx="33" ry="10" fill="url(#shine)"/>
+  <g fill="url(#white)" stroke="#311d13" stroke-width="2.5">
+    <ellipse cx="50" cy="45" rx="16" ry="18"/>
+    <ellipse cx="88" cy="45" rx="16" ry="18"/>
+  </g>
+  <g fill="#2b170d">
+    <circle cx="51" cy="33.5" r="5.8"/>
+    <circle cx="89" cy="33.5" r="5.8"/>
+    <rect x="42" y="91" width="35" height="6" rx="3"/>
+  </g>
+  <g fill="none" stroke="#f51019" stroke-width="9">
+    <circle cx="64" cy="64" r="59"/>
+    <path d="M22 22 106 106"/>
+  </g>
+</svg>

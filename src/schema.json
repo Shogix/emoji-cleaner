@@ -1,0 +1,34 @@
+[
+  {
+    "namespace": "emojiView",
+    "functions": [
+      {
+        "name": "configure",
+        "type": "function",
+        "async": true,
+        "parameters": [
+          {
+            "name": "list",
+            "type": "boolean"
+          },
+          {
+            "name": "header",
+            "type": "boolean"
+          },
+          {
+            "name": "reply",
+            "type": "boolean"
+          },
+          {
+            "name": "forward",
+            "type": "boolean"
+          },
+          {
+            "name": "tooltips",
+            "type": "boolean"
+          }
+        ]
+      }
+    ]
+  }
+]

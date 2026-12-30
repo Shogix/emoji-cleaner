@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emoji Cleaner</title>
+<link rel="stylesheet" href="options.css">
+<script defer src="options.js"></script>
+</head>
+<body>
+<main>
+<header>
+<div class="comparison">
+<div><b id="originalName"></b><span id="originalSample"></span></div>
+<span class="arrow" aria-hidden="true">→</span>
+<div><b id="cleanName"></b><span id="cleanSample"></span></div>
+</div>
+<select id="lang" aria-label="Langue / Language"><option value="en">English</option><option value="fr">Français</option></select>
+</header>
+<section aria-labelledby="read">
+<h2 id="read"></h2>
+<p id="readNote"></p>
+<div class="panel">
+<label><span><b id="listName"></b><small id="listSample"></small></span><input type="checkbox" role="switch" id="list" aria-labelledby="listName" aria-describedby="listSample" disabled></label>
+<label><span><b id="tooltipsName"></b><small id="tooltipsSample"></small></span><input type="checkbox" role="switch" id="tooltips" aria-labelledby="tooltipsName" aria-describedby="tooltipsSample" disabled></label>
+<label><span><b id="headerName"></b><small id="headerSample"></small></span><input type="checkbox" role="switch" id="header" aria-labelledby="headerName" aria-describedby="headerSample" disabled></label>
+</div>
+</section>
+<section aria-labelledby="write">
+<h2 id="write"></h2><p id="writeNote"></p>
+<div class="panel">
+<label><span><b id="replyName"></b><small id="replySample"></small></span><input type="checkbox" role="switch" id="reply" aria-labelledby="replyName" aria-describedby="replySample" disabled></label>
+<label><span><b id="forwardName"></b><small id="forwardSample"></small></span><input type="checkbox" role="switch" id="forward" aria-labelledby="forwardName" aria-describedby="forwardSample" disabled></label>
+</div>
+<p id="drafts"></p>
+</section>
+<p class="tip"><span aria-hidden="true">💡</span><span id="filterHint"></span></p>
+<footer><output aria-live="polite"></output><button id="reset" disabled></button></footer>
+<small id="version"></small>
+</main>
+</body></html>
